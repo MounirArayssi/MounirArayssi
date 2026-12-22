@@ -4,6 +4,17 @@ I build backend applications, data pipelines, and machine learning models with P
 
 [LinkedIn](https://www.linkedin.com/in/mounir-arayssi/) · [The Hoop Ledger](https://thehoopledger.com) · [Research and Writing](https://mounirarayssi.substack.com/)
 
+## Technical Skills
+
+| Area | Technologies |
+|---|---|
+| Languages | Python, SQL, JavaScript, Java |
+| Backend & APIs | Django, FastAPI, REST APIs, SQLAlchemy |
+| Data Engineering | PostgreSQL, MySQL, BigQuery, Airflow, ETL |
+| Machine Learning | scikit-learn, CatBoost, LightGBM, SHAP |
+| Analytics | pandas, NumPy, SciPy, Power BI, Excel |
+| Development & Infrastructure | React, Docker, Git, GitHub Actions, Linux, GCP |
+
 ## Selected Projects
 
 ### [The Hoop Ledger](https://thehoopledger.com)
